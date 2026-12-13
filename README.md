@@ -1,3 +1,8 @@
-# Tổng Kho Yến Trùm
+# Web bán hàng Hoàng Yến
 
-Web Tổng Kho Yến Trùm — chuyên đồ gia dụng thông minh.
+Web bán hàng Hoàng Yến — đồ gia dụng thông minh, hàng Tết và sản phẩm bán tốt.
+
+- 61 sản phẩm chia theo ngành
+- Hàng Tết và sản phẩm bán tốt lên đầu
+- Đặt hàng COD trên web hoặc đặt hàng trên Shopee
+- Hotline/Zalo: 0922 68 7777
