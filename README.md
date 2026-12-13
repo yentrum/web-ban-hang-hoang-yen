@@ -1,6 +1,6 @@
-# Web bán hàng Hoàng Yến
+# Web bán hàng Tổng kho gia dụng
 
-Web bán hàng Hoàng Yến — đồ gia dụng thông minh, hàng Tết và sản phẩm bán tốt.
+Web bán hàng Tổng kho gia dụng — đồ gia dụng thông minh, hàng Tết và sản phẩm bán tốt.
 
 - 61 sản phẩm chia theo ngành
 - Hàng Tết và sản phẩm bán tốt lên đầu
