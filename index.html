@@ -446,6 +446,12 @@ footer.site{background:var(--paper);border-top:1px solid var(--line2);margin-top
 .remove-btn{border:0;background:transparent;color:var(--faint);font-size:12.5px;text-decoration:underline;padding:6px 2px;min-height:32px}
 .remove-btn:hover{color:var(--sale)}
 .drawer-foot{border-top:1px solid var(--line2);padding:20px 24px calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.drawer-totals{display:grid;gap:9px;margin-bottom:8px;font-size:14.5px;color:var(--ink2)}
+.drawer-totals .drow{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.drawer-totals .drow b{color:var(--ink);white-space:nowrap;text-align:right}
+.drawer-totals .drow.cod-fee b{color:var(--navy)}
+.drawer-totals .drow.grand{border-top:1px solid var(--line);padding-top:11px;font-weight:700;color:var(--ink)}
+.drawer-totals .drow.grand b{font-size:22px;color:var(--sale);white-space:normal;line-height:1.3}
 .subtotal{display:flex;justify-content:space-between;align-items:baseline;font-size:14.5px;margin-bottom:6px;color:var(--ink2)}
 .subtotal b{font-size:22px;color:var(--sale);font-weight:700}
 .drawer-note{font-size:12.5px;color:var(--muted);line-height:1.65;margin:0 0 16px}
@@ -548,8 +554,9 @@ footer.site{background:var(--paper);border-top:1px solid var(--line2);margin-top
 .co-item .line.need{color:var(--sale);font-size:13px}
 .co-totals{display:grid;gap:11px;padding:18px 0 4px;font-size:14.5px;color:var(--ink2)}
 .co-totals .trow{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
-.co-totals .trow b{color:var(--ink);white-space:nowrap}
-.co-totals .ship b{color:var(--navy);font-size:13px;text-align:right}
+.co-totals .trow b{color:var(--ink);white-space:nowrap;text-align:right}
+.co-totals .cod-fee span small{display:block;margin-top:2px;font-size:12.5px;color:var(--muted)}
+.co-totals .cod-fee b{color:var(--navy)}
 .co-totals .grand{border-top:1px solid var(--line);padding-top:14px;font-weight:700;color:var(--ink)}
 .co-totals .grand span{flex:none}
 .co-totals .grand b{font-size:clamp(17px,4.6vw,23px);color:var(--sale);text-align:right;white-space:normal;line-height:1.3}
@@ -1332,7 +1339,7 @@ a.benefit:hover{transform:translateY(-2px);border-color:#f2b09c}
         <div class="co-contact">
           <small>Liên hệ với Hoàng Yến</small>
           <h3>Cần shop tư vấn trước khi đặt?</h3>
-          <p>Gọi hoặc nhắn tin để shop xác nhận phân loại, giá buôn khi mua từ 2 sản phẩm và phí vận chuyển.</p>
+          <p>Gọi hoặc nhắn tin để shop xác nhận phân loại, giá buôn khi mua từ 2 sản phẩm và phí thu COD 30.000đ/sản phẩm.</p>
           <div class="co-contact-btns">
             <a class="cc-call" href="tel:0922687777">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1345,7 +1352,7 @@ a.benefit:hover{transform:translateY(-2px);border-color:#f2b09c}
 
         <form class="co-card co-form" id="checkoutForm" novalidate>
           <h3>Thông tin thanh toán</h3>
-          <p class="co-sub">Điền thông tin nhận hàng bên dưới. Shop sẽ gọi xác nhận đơn, phân loại và phí vận chuyển trước khi giao.</p>
+          <p class="co-sub">Điền thông tin nhận hàng bên dưới. Phí thu COD tự động 30.000đ cho mỗi sản phẩm; shop sẽ gọi xác nhận đơn và phân loại trước khi giao.</p>
           <div class="co-fields">
             <div class="field">
               <label for="coName">Họ và tên <span class="req">*</span></label>
@@ -1388,7 +1395,7 @@ a.benefit:hover{transform:translateY(-2px);border-color:#f2b09c}
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></svg>
             Thanh toán khi nhận hàng (COD)
           </b>
-          <span>Trả tiền mặt khi giao hàng. Shop gọi xác nhận trước khi gửi đơn đi.</span>
+          <span>Khách thanh toán tiền hàng + phí thu COD (30.000đ × số lượng sản phẩm) khi nhận hàng. Shop gọi xác nhận trước khi gửi đơn đi.</span>
         </div>
         <button type="button" class="co-order-btn" id="coOrderBtn">Đặt hàng COD</button>
         <p class="co-note">Bấm Đặt hàng COD để tạo mã đơn và nội dung đơn. Sau đó chị bấm “Gửi đơn qua Zalo” hoặc Messenger để shop nhận đơn — đơn chỉ được gửi khi chị bấm gửi ở bước tiếp theo.</p>
@@ -1412,7 +1419,7 @@ a.benefit:hover{transform:translateY(-2px);border-color:#f2b09c}
 </section>
 
 <div class="checkout-sticky" id="checkoutSticky">
-  <div class="cs-total"><small>Tổng tạm tính</small><b id="stickyTotal">0đ</b></div>
+  <div class="cs-total"><small>Tổng thanh toán COD</small><b id="stickyTotal">0đ</b></div>
   <button type="button" id="stickyOrderBtn">Đặt hàng COD</button>
 </div>
 
@@ -1503,8 +1510,12 @@ a.benefit:hover{transform:translateY(-2px);border-color:#f2b09c}
   </div>
   <div class="drawer-body" id="cartBody"></div>
   <div class="drawer-foot" id="cartFoot" hidden>
-    <div class="subtotal"><span>Tổng tạm tính</span><b id="subtotal">0đ</b></div>
-    <p class="drawer-note" id="drawerNote">Thanh toán khi nhận hàng (COD). Món có nhiều phân loại, chị chọn đúng phân loại để giá hiển thị chính xác; phí vận chuyển shop xác nhận khi gọi.</p>
+    <div class="drawer-totals">
+      <div class="drow"><span>Tạm tính tiền hàng</span><b id="drawerSubtotal">0đ</b></div>
+      <div class="drow cod-fee"><span id="drawerCodLabel">Phí thu COD (30.000đ × 0)</span><b id="drawerCodFee">0đ</b></div>
+      <div class="drow grand"><span>Tổng thanh toán COD</span><b id="subtotal">0đ</b></div>
+    </div>
+    <p class="drawer-note" id="drawerNote">Khách thanh toán tiền hàng + phí thu COD 30.000đ/sản phẩm khi nhận hàng. Món có nhiều phân loại, chị chọn đúng phân loại để giá hiển thị chính xác.</p>
     <button type="button" class="drawer-checkout" id="drawerCheckout">Đặt hàng COD trên web</button>
     <div id="drawerShopee"></div>
     <div class="drawer-cta" style="margin-top:10px">
@@ -1984,6 +1995,21 @@ function cartSubtotal(){
   });
   return { total: s, complete: complete };
 }
+/* Phí thu COD tự động: 30.000đ cho mỗi sản phẩm trong giỏ/đơn */
+var COD_FEE_PER_ITEM = 30000;
+function cartTotals(){
+  var sub = cartSubtotal();
+  var qty = cartQtyTotal();
+  var codFee = COD_FEE_PER_ITEM * qty;
+  return { qty: qty, subtotal: sub.total, complete: sub.complete, codFee: codFee, grand: sub.total + codFee };
+}
+function goodsLabel(t){
+  if (t.complete) return fmt(t.subtotal);
+  return t.subtotal ? fmt(t.subtotal) + " + món chưa chọn phân loại" : "Chưa chọn phân loại";
+}
+function grandLabel(t){
+  return fmt(t.grand) + (t.complete ? "" : " + món chưa chọn phân loại");
+}
 function mergeCart(){
   var merged = [];
   cartItems.forEach(function(it){
@@ -2046,8 +2072,11 @@ function renderCart(){
         '</div>' +
       '</div>';
     }).join("");
-    var sub = cartSubtotal();
-    document.getElementById("subtotal").textContent = sub.complete ? fmt(sub.total) : (sub.total ? fmt(sub.total) + " + món chưa chọn phân loại" : "Chưa chọn phân loại");
+    var t = cartTotals();
+    document.getElementById("drawerSubtotal").textContent = goodsLabel(t);
+    document.getElementById("drawerCodLabel").textContent = "Phí thu COD (30.000đ × " + t.qty + ")";
+    document.getElementById("drawerCodFee").textContent = fmt(t.codFee);
+    document.getElementById("subtotal").textContent = grandLabel(t);
   }
   document.getElementById("drawerShopee").innerHTML = cartItems.length ? shopeeAltHTML() : "";
   renderCheckoutSummary();
@@ -2159,15 +2188,14 @@ function renderCheckoutSummary(){
       '</div>' +
     '</div>';
   }).join("");
-  var sub = cartSubtotal();
-  var grand = sub.complete ? fmt(sub.total) : (sub.total ? fmt(sub.total) + " + món chưa chọn phân loại" : "Chưa chọn phân loại");
+  var t = cartTotals();
   totals.innerHTML =
     '<div class="co-totals">' +
-      '<div class="trow"><span>Tạm tính</span><b>' + grand + '</b></div>' +
-      '<div class="trow ship"><span>Phí vận chuyển</span><b>Shop xác nhận khi gọi</b></div>' +
-      '<div class="trow grand"><span>Tổng tạm tính</span><b>' + grand + '</b></div>' +
+      '<div class="trow"><span>Tạm tính tiền hàng</span><b>' + goodsLabel(t) + '</b></div>' +
+      '<div class="trow cod-fee"><span>Phí thu COD<small>30.000đ × ' + t.qty + ' sản phẩm</small></span><b>' + fmt(t.codFee) + '</b></div>' +
+      '<div class="trow grand"><span>Tổng thanh toán COD</span><b>' + grandLabel(t) + '</b></div>' +
     '</div>';
-  document.getElementById("stickyTotal").textContent = grand;
+  document.getElementById("stickyTotal").textContent = grandLabel(t);
 }
 document.getElementById("orderItems").addEventListener("click", function(e){
   var inc = e.target.closest("[data-co-inc]");
@@ -2254,7 +2282,7 @@ function makeOrderCode(){
   return "HY-" + stamp + "-" + rand;
 }
 function composeOrder(info, code){
-  var sub = cartSubtotal();
+  var t = cartTotals();
   var lines = [];
   lines.push("ĐƠN HÀNG HOÀNG YẾN — Mã đơn: " + code);
   lines.push("Họ và tên: " + info.name);
@@ -2273,10 +2301,10 @@ function composeOrder(info, code){
     lines.push("   Số lượng: " + item.qty + " × " + fmt(u) + " = " + fmt(u * item.qty));
   });
   lines.push("");
-  lines.push("Tạm tính: " + fmt(sub.total));
-  lines.push("Phí vận chuyển: shop xác nhận khi gọi");
-  lines.push("Tổng tạm tính: " + fmt(sub.total));
-  lines.push("Thanh toán: khi nhận hàng (COD) — trả tiền mặt khi giao hàng");
+  lines.push("Tạm tính tiền hàng: " + fmt(t.subtotal));
+  lines.push("Phí thu COD (30.000đ × " + t.qty + " sản phẩm): " + fmt(t.codFee));
+  lines.push("Tổng thanh toán COD: " + fmt(t.grand));
+  lines.push("Thanh toán: khi nhận hàng (COD) — khách thanh toán tiền hàng + phí thu COD khi giao hàng");
   return lines.join("\n");
 }
 function copyOrderText(showToast){
