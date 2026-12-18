@@ -5,4 +5,5 @@ Web bán hàng Tổng Kho Gia Dụng — đồ gia dụng thông minh, hàng T�
 - 61 sản phẩm chia theo ngành
 - Hàng Tết và sản phẩm bán tốt lên đầu
 - Đặt hàng COD trên web hoặc đặt hàng trên Shopee
-- Hotline/Zalo: 0922 68 7777
+- Hotline/Zalo: 092 652 9999
+- Messenger: OenonVN
